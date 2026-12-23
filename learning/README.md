@@ -8,10 +8,10 @@ Use John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/
 
 | Read when needed | How it enters this problem |
 | --- | --- |
-| [`1.1.3, p. 24](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf#page=24) | Singular vectors split two output subspaces into planes in the [bit-flip proof](../science/bit-flip.md). |
-| [`2.1.3, p. 67](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf#page=10) and [`2.2, p. 72](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf#page=15) | Partial traces turn a single device into three experiments in the [model](../science/model.md). A purification can be used to bound a distance even when the laboratory has no access to the purifier. |
-| [`3.1.1, p. 125](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=2) and [`3.2, p. 139](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=16) | A bounded measurement distinguishes states. The pure-state overlap formula is powerful, but M19 shows the danger of applying it directly to mixtures. |
-| [``3.3.2–3.3.3, pp. 166–175](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=43) | The completely bounded trace norm is the diamond norm used here. Each error includes a factor of one half. Keep a reference even when you discard one physical output. |
+| [§1.1.3, p. 24](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf#page=24) | Singular vectors split two output subspaces into planes in the [bit-flip proof](../science/bit-flip.md). |
+| [§2.1.3, p. 67](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf#page=10) and [§2.2, p. 72](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf#page=15) | Partial traces turn a single device into three experiments in the [model](../science/model.md). A purification can be used to bound a distance even when the laboratory has no access to the purifier. |
+| [§3.1.1, p. 125](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=2) and [§3.2, p. 139](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=16) | A bounded measurement distinguishes states. The pure-state overlap formula is powerful, but M19 shows the danger of applying it directly to mixtures. |
+| [§§3.3.2–3.3.3, pp. 166–175](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=43) | The completely bounded trace norm is the diamond norm used here. Each error includes a factor of one half. Keep a reference even when you discard one physical output. |
 
 ## Work through the first separation
 

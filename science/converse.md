@@ -205,7 +205,7 @@ We will also use the coherence between the passing and failing subspaces.
 
 ### Keep an off-diagonal block
 
-For $`D_0=W\beta W^\dagger-T\beta T^\dagger`$ put $`S_0=2P-I`$. The off-diagonal part $`(D_0-S_0D_0 S_0)/2`$ has trace norm at most $`\|D_0\|_1`$ by the triangle inequality. Its two blocks are $`Z\beta A^\dagger T^\dagger`$ and its adjoint, so its norm is twice $`\|Z\beta A^\dagger\|_1`$. Hence
+For $`D_0=W\beta W^\dagger-T\beta T^\dagger`$ put $`S_0=2P-I`$. The off-diagonal part $`(D_0-S_0 D_0 S_0)/2`$ has trace norm at most $`\|D_0\|_1`$ by the triangle inequality. Its two blocks are $`Z\beta A^\dagger T^\dagger`$ and its adjoint, so its norm is twice $`\|Z\beta A^\dagger\|_1`$. Hence
 
 ```math
 \begin{aligned}

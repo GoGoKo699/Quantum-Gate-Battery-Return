@@ -1,6 +1,6 @@
 # Quantum Gate Battery Return
 
-**Can a battery pass a return test and still carry a record of the gate it powered?** Yes. A device can pass separate checks on the gate output and the battery while failing a test of the two together. For a bit flip, demanding a product output costs **π times as much energy span** at high accuracy. If only the initial mean energy is limited, the factor is **2.752**.
+**Can a gate and its battery each pass inspection while the pair fails?** Yes. Separate tests can miss correlations between the gate output and the returned battery. For a bit flip, demanding a product output costs **π times as much energy span** at high accuracy. If only the initial mean energy is limited, the factor is **2.752**.
 
 ## Try a 17-level battery
 
