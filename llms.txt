@@ -1,0 +1,20 @@
+# Quantum Gate Battery Return
+
+> Which energy budget implements an unknown-input gate, returns its battery, or also removes output correlations? The one-use error is half the diamond distance. The battery begins independently and a single closed conserving unitary acts on it and the system.
+
+## Read by question
+
+- [Overview](README.md) gives the 17-level witness and the leading ratios.
+- [Scientific route](science/README.md) explains the physical interpretation and limits.
+- [Model and theorem](science/model.md) defines the three scores, separate infima, energy budgets, uniform regime, balanced condition and asymmetric example.
+- [Exact flip](science/bit-flip.md) gives the path matrix, common separating observable, endpoint phases and translated mixture.
+- [Separate return](science/marginal.md) proves the span and mean lower bounds by energy measurements.
+- [Joint and gate lower bounds](science/converse.md) derives the tagged overlap, clipped Airy test, mixed-state compression and minimizing ensemble.
+- [Devices](science/construction.md) gives the corrected gate, packet choices, uniformly mixed translates and finite realization for real spectra.
+- [Attribution](references/README.md) distinguishes earlier reduced gate and catalyst results. See also the [bibliography](references/sources.bib).
+- [Study](learning/README.md) connects Watrous to the [30 milestones](learning/MILESTONES.md).
+- [Reproduce](verification/README.md) explains how to run [the checks](verification/check.py).
+
+## Preserve these qualifications
+
+The factor of π is for span, and 2κ is for mean energy. Both compare the joint optimum with the best maximum of two separate errors when gain and loss are balanced. The reduced gate alone has quadratic accuracy in the inverse budget. The joint coefficient remains bounded between two values for asymmetric changes. The finite example uses a particular mixture for the separate tests and an optimum over all allowed devices for the joint test. Do not infer a dimension bound, a control time or indefinitely repeatable use.
